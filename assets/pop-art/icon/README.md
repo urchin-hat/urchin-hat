@@ -6,4 +6,4 @@
 
 764×764pxのPNG画像です。
 
-![紫髪少女のGitHubアイコン](./purple-haired-girl-github-764.png)
+![紫髪少女のGitHubアイコン](./purple-haired-girl-github.png)
